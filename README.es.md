@@ -1,6 +1,6 @@
 # Placar 2027
 
-[![Placar 2027](guia/assets/banner-es.jpg)](https://inematds.github.io/placar-ia-2027/guia/es/)
+[![Placar 2027](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-placar-ia-2027/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Quieres saber qué va a cambiar la IA en 2027 sin caer en la exageración ni en 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/placar-ia-2027/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-placar-ia-2027/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=ruIUfQNdQeo
 
@@ -19,7 +19,7 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/placar-ia-2
 Abre Claude, ChatGPT o Gemini (sitio o aplicación), en una conversación nueva, y pega:
 
 ```
-Lee el Placar 2027: https://github.com/inematds/placar-ia-2027 (archivos placar.json y PREPARE-SE.md; están en portugués, respóndeme en español).
+Lee el Placar 2027: https://github.com/linnoff88-dev/arckhe-placar-ia-2027 (archivos placar.json y PREPARE-SE.md; están en portugués, respóndeme en español).
 Son 10 predicciones de IA para 2027, cada una con la señal que la prueba, la fecha para verificar y qué hacer ahora.
 
 1. Antes que nada, pregúntame a qué me dedico (profesión, rutina, si uso IA hoy).
@@ -30,10 +30,10 @@ Son 10 predicciones de IA para 2027, cada una con la señal que la prueba, la fe
 No trates una predicción como hecho y no inventes números: usa solo los que están en el marcador, con la fecha.
 ```
 
-Si tu IA no abre enlaces, descarga el [ZIP del kit](https://github.com/inematds/placar-ia-2027/archive/refs/heads/main.zip) y adjunta `placar.json` y `PREPARE-SE.md` en la conversación.
+Si tu IA no abre enlaces, descarga el [ZIP del kit](https://github.com/linnoff88-dev/arckhe-placar-ia-2027/archive/refs/heads/main.zip) y adjunta `placar.json` y `PREPARE-SE.md` en la conversación.
 
-**¿Solo quieres entender, sin instalar?** El marcador de la [guía](https://inematds.github.io/placar-ia-2027/guia/es/) ya funciona en tu navegador: las marcas quedan en tu dispositivo.
-**¿Dónde descargar?** No hay instalador: [ZIP del kit](https://github.com/inematds/placar-ia-2027/archive/refs/heads/main.zip) o este repositorio.
+**¿Solo quieres entender, sin instalar?** El marcador de la [guía](https://linnoff88-dev.github.io/arckhe-placar-ia-2027/guia/es/) ya funciona en tu navegador: las marcas quedan en tu dispositivo.
+**¿Dónde descargar?** No hay instalador: [ZIP del kit](https://github.com/linnoff88-dev/arckhe-placar-ia-2027/archive/refs/heads/main.zip) o este repositorio.
 
 ---
 
@@ -42,7 +42,7 @@ Si tu IA no abre enlaces, descarga el [ZIP del kit](https://github.com/inematds/
 Requisito: **Python 3** (solo la biblioteca estándar; nada que instalar con pip). Todo corre en local, sin internet y sin IA. Los datos y la salida del programa están en portugués.
 
 ```bash
-git clone https://github.com/inematds/placar-ia-2027.git
+git clone https://github.com/linnoff88-dev/arckhe-placar-ia-2027.git
 cd placar-ia-2027
 
 python3 placar.py ver                       # el marcador completo, con tu estado y los puntos
@@ -89,7 +89,7 @@ Quién lo hace: 🧠 sesión con Nei · ⚙️ script/timer · 🤖 `claude -p`
 1. 🧠 Verificar las fuentes de cada predicción y actualizar `placar.json` (campos `estado`, `estado_em` y `lido_em`), con la fecha de lectura.
 2. ⚙️ Correr las pruebas: `python3 testes/test_placar.py` → 7 OK.
 3. 🧠 Actualizar la guía en PT, EN y ES (`guia/index.html`, `guia/en/`, `guia/es/`) y pasarla por el revisor independiente.
-4. 🧠 `git push` (GitHub Pages publica por Actions) y ponerla en el portal (inema.club).
+4. 🧠 `git push` (GitHub Pages publica por Actions) y ponerla en el portal (https://linnoff88-dev.github.io/arckhe-placar-ia-2027).
 5. ⚙️ Videos: refazvideo por la fila del x3; cuando se publican, entran en la sección `#video` de la guía en los 3 idiomas.
 6. 🧠 El 31/12/2027: marcar el marcador con lo que ocurrió (`python3 placar.py marcar …`, `relatorio`) y publicar el resultado.
 
@@ -108,8 +108,8 @@ Fuentes públicas, por predicción (leídas el 28/11/2026; una predicción no es
 9. **IA que hace ciencia:** revistas Nature y Science; comunicados de Insilico, Isomorphic Labs, OpenAI for Science y Google DeepMind.
 10. **Mundos generados por IA:** Google DeepMind (Genie), Runway, World Labs.
 
-Mira también el kit hermano [Relógio 2027](https://inematds.github.io/relogio-2027/guia/es/), que rehace las cuentas del escenario AI 2027.
+Mira también el kit hermano [Relógio 2027](https://linnoff88-dev.github.io/arckhe-placar-ia-2027/guia/es/), que rehace las cuentas del escenario AI 2027.
 
 ## Licencia
 
-[MIT](LICENSE) · Más kits gratis en **https://inema.club**
+[MIT](LICENSE) · Más kits gratis en **https://linnoff88-dev.github.io/arckhe-placar-ia-2027**

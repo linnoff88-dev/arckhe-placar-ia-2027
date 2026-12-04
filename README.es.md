@@ -1,6 +1,6 @@
 # Placar 2027
 
-[![Placar 2027](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-placar-ia-2027/guia/es/)
+[![Placar 2027](https://linnoff88-dev.github.io/arckhe-placar-ia-2027/guia/)](https://linnoff88-dev.github.io/arckhe-placar-ia-2027/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

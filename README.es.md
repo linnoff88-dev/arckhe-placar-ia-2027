@@ -89,7 +89,7 @@ Quién lo hace: 🧠 sesión con Nei · ⚙️ script/timer · 🤖 `claude -p`
 1. 🧠 Verificar las fuentes de cada predicción y actualizar `placar.json` (campos `estado`, `estado_em` y `lido_em`), con la fecha de lectura.
 2. ⚙️ Correr las pruebas: `python3 testes/test_placar.py` → 7 OK.
 3. 🧠 Actualizar la guía en PT, EN y ES (`guia/index.html`, `guia/en/`, `guia/es/`) y pasarla por el revisor independiente.
-4. 🧠 `git push` (GitHub Pages publica por Actions) y ponerla en el portal (https://linnoff88-dev.github.io/arckhe-placar-ia-2027).
+4. 🧠 `git push` (GitHub Pages publica por Actions) y ponerla en el portal (https://linnoff88-dev.github.io/arckhe-placar-ia-2027/).
 5. ⚙️ Videos: refazvideo por la fila del x3; cuando se publican, entran en la sección `#video` de la guía en los 3 idiomas.
 6. 🧠 El 31/12/2027: marcar el marcador con lo que ocurrió (`python3 placar.py marcar …`, `relatorio`) y publicar el resultado.
 
